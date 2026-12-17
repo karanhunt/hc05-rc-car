@@ -1,0 +1,19 @@
+# Android / Gradle build caches & local config
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+android-app/.idea/
+*.iml
+
+# PlatformIO & build logs
+build/firmware/.pio/
+build/*.log
+
+# Local backup archive (kept locally, not pushed)
+archive/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/

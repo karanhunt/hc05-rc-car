@@ -1,0 +1,50 @@
+<resources>
+    <!-- Surfaces & Borders -->
+    <color name="bg_canvas">#F1F5F9</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_subtle">#F8FAFC</color>
+    <color name="stroke_card">#E2E8F0</color>
+    <color name="stroke_strong">#CBD5E1</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_on_accent">#FFFFFF</color>
+
+    <!-- Brand & Drive Controls -->
+    <color name="brand_primary">#1D4ED8</color>
+    <color name="brand_primary_dark">#1E40AF</color>
+    <color name="brand_primary_soft">#DBEAFE</color>
+    <color name="dpad_surface">#EFF6FF</color>
+    <color name="dpad_surface_pressed">#DBEAFE</color>
+    <color name="dpad_stroke">#BFDBFE</color>
+    <color name="dpad_icon">#1E3A8A</color>
+
+    <!-- Semantic Status -->
+    <color name="ok">#16A34A</color>
+    <color name="ok_soft">#DCFCE7</color>
+    <color name="ok_text">#15803D</color>
+
+    <color name="warn">#D97706</color>
+    <color name="warn_soft">#FEF3C7</color>
+    <color name="warn_text">#B45309</color>
+
+    <color name="danger">#DC2626</color>
+    <color name="danger_soft">#FEE2E2</color>
+    <color name="danger_border">#FCA5A5</color>
+    <color name="danger_text">#B91C1C</color>
+
+    <color name="info_cyan">#0284C7</color>
+    <color name="info_cyan_soft">#E0F2FE</color>
+    <color name="info_cyan_text">#0369A1</color>
+
+    <!-- Debug Console -->
+    <color name="console_bg">#0F172A</color>
+    <color name="console_border">#1E293B</color>
+    <color name="console_text">#E2E8F0</color>
+    <color name="console_muted">#94A3B8</color>
+
+    <!-- Progress Track -->
+    <color name="track_neutral">#E2E8F0</color>
+</resources>

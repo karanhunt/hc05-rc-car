@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">RC Car HC-05</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_stop">STOP</string>
+    <string name="label_distance">DISTANCE</string>
+    <string name="label_gas">GAS (MQ-2)</string>
+    <string name="label_temp">TEMPERATURE</string>
+    <string name="label_humidity">HUMIDITY</string>
+    <string name="label_soil">SOIL MOISTURE</string>
+    <string name="label_drive_controls">DRIVE CONTROLS</string>
+    <string name="label_hold_to_move">Hold to move</string>
+    <string name="label_servo_angle">SERVO GIMBAL</string>
+    <string name="label_link_telemetry">LINK TELEMETRY</string>
+    <string name="label_debug_console">RX / TX CONSOLE</string>
+</resources>
